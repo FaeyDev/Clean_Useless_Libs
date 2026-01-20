@@ -1,0 +1,6 @@
+id=libclean
+name=Clean Useless Libs
+version=v0.1
+versionCode=1
+author=欣恋
+description=Stops system libs, using the replace method to stop useless system libs. @magiskmodules22 [telegram]
